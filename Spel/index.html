@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="/Spel/css/general.css">
+        <script src="/Spel/js/main.js" defer></script>
+    </head>
+    <body>
+        <header> 
+            <h1>Spela spel</h1>
+        </header>
+        <nav>
+            <ul>
+                <li>Matematik</li>
+                <li class="extra">~</li>
+                <li>Sten, sax, påse</li>
+                <li class="extra">~</li>
+                <li>Reaktion</li>
+            </ul>
+        </nav>
+  
+        <div id="math">
+            <h2>Matematik</h2>
+
+            <h4 id="question1">Vad är 20+22?</h4>
+            <input type="number" id="answer1" placeholder="Ditt svar..">
+            <button id="checkBtn1">Kolla svar</button>
+            <h4 id="result1"></h4>
+
+            <h4 id="question2">Vad är 45+25?</h4>
+            <input type="number" id="answer2" placeholder="Ditt svar..">
+            <button id="checkBtn2">Kolla svar</button>
+            <h4 id="result2"></h4>
+
+            <h4 id="queston3">Vad är 120+180?</h4>
+            <input type="number" id="answer3" placeholder="Ditt svar..">
+            <button id="checkBtn3">Kolla svar</button>
+            <h4 id="result3"></h4>
+        </div>
+
+        <div id="rps">
+            <h2>Sten, sax, påse</h2>
+            <h3>Välj ett alternativ:</h3>
+          <div id="knappar">
+            <button class="choice" data-choice="sten">Sten</button>
+            <button class="choice"data-choice="sax">Sax</button>
+            <button class="choice" data-choice="påse">Påse</button>
+         </div>
+         <h2 id="rps-result"></h2>
+        </div>
+
+        <div id="reaction">
+            <h2>Reaktion</h2>
+        </div>
+
+    </body>
+</html>
