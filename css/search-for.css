@@ -1,0 +1,89 @@
+body {
+  background-color: rgb(246, 244, 244);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#Hero-text {
+  display: flex;
+  justify-content: center;
+  border: 1px solid rgb(54, 54, 54);
+  padding: 2rem;
+  margin-top: 0;
+  color: rgb(80, 80, 228);
+  font-family: Arial, Helvetica, sans-serif;
+  text-shadow: 2px 2px 5px rgba(68, 68, 156, 0.612);
+  box-shadow: 2px 2px 5px black;
+  width: 100%;
+}
+
+
+#input-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  max-width: 500px;
+  gap: 0.2rem;
+  margin-top: 4rem;
+}
+
+#searchInput {
+  width: 500px;
+  height: 35px; 
+  border: 2px solid black;
+  border-radius: 4px 0 0 4px;
+  cursor: text black;
+  box-shadow: 2px 2px 2px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  flex: 1;
+}
+
+.material-symbols-outlined{
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 2px;
+  box-shadow: 2px 2px 2px;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+  border-bottom: 1px solid black;
+  margin-bottom: 15px;
+}
+
+
+#result-list {
+  width: 100%;
+  max-width: 468px;
+  margin: 0;
+  margin-top: -1px;
+  margin-left: -32px;
+  background-color: white;
+  border: 1px solid #ccc;
+  display: none;
+  list-style: none;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+
+
+#go-back-button {
+ background-color: black;
+  color: white;
+  font-weight: bold;
+  font-size: small;
+  padding: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-top: 5rem;
+}
+
+#go-back-button:hover {
+  transform: scale(1.1);
+}

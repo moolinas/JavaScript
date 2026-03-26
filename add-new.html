@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/todo/css/add-new.css">
+  <script src="/todo/js/add-new.js" defer></script>
+
+</head>
+<body>
+  <h1 id="Hero-text">Add new To-do</h1>
+   <div id="options-container">
+    <div class="input-container">
+
+    <div class="labels-position">
+    <label for="name">Name:</label>
+    <input id="searchInput" name="name" placeholder="Name"> 
+    </div>
+
+    <div class="labels-position">
+    <label for="description">Description:</label>
+    <textarea id="todo" name="description" placeholder="Description"></textarea>
+    </div>
+
+    <div class="labels-position">
+    <label for="status">Status:</label>
+    <select id="status" name="status">
+      <option value="klar">Klar</option>
+      <option value="ej-klar">Ej klar</option>
+    </select>
+    </div>
+
+    <div class="labels-position">
+    <label for="date">Date:</label>
+    <input type="date" id="myDate" name="date">
+    </div>
+
+    <div id="message"></div>
+
+    <button id="addToDoBtn">Add To-do</button>
+  
+   </div>
+   </div>
+
+   <button id="go-back-button">Go back to start</button>
+
+</body>
+</html>

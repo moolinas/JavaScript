@@ -1,0 +1,66 @@
+body {
+  background-color: rgb(246, 244, 244);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#Hero-text {
+  display: flex;
+  justify-content: center;
+  border: 1px solid rgb(54, 54, 54);
+  padding: 2rem;
+  margin-top: 0;
+  color: rgb(80, 80, 228);
+  font-family: Arial, Helvetica, sans-serif;
+  text-shadow: 2px 2px 5px rgba(68, 68, 156, 0.612);
+  box-shadow: 2px 2px 5px black;
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+}
+
+li {
+  margin-top: 0.5rem;
+  border: 1.5px solid black;
+  padding: 1rem;
+  border-radius: 4px;
+  box-shadow: 2px 2px 2px;
+  list-style: none;
+  background-color: white;
+  
+}
+
+.deleteBtn {
+ background-color: black;
+  color: white;
+  font-weight: bold;
+  font-size: small;
+  padding: 0.2rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-left: 1rem;
+}
+
+#deleteBtn:hover {
+  transform: scale(1.1);
+}
+
+#go-back-button {
+ background-color: black;
+  color: white;
+  font-weight: bold;
+  font-size: small;
+  padding: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-top: 5rem;
+}
+
+#go-back-button:hover {
+  transform: scale(1.1);
+}
